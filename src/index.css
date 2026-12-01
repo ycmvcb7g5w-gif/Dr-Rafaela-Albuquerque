@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Paleta Branco & Bege Sofisticado */
+  --color-brand: #8C6D4F;
+  --color-brand-dark: #6E543B;
+  --color-brand-pastel: #F7F3ED;
+  --color-brand-beige: #EFE7DC;
+  --color-cta: #7D6044;
+  --color-cta-dark: #614932;
+  --color-ink: #2C241E;
+  --color-ink-muted: #6B5E53;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Diagonal Hero Beige Cut */
+.hero-diagonal-panel {
+  clip-path: polygon(10% 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+@media (max-width: 1023px) {
+  .hero-diagonal-panel {
+    clip-path: polygon(0 6%, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+/* Custom Cursor Visibility on Fine Pointer Desktop Only */
+@media (hover: hover) and (pointer: fine) {
+  body.has-custom-cursor a,
+  body.has-custom-cursor button,
+  body.has-custom-cursor [data-cursor] {
+    cursor: none;
+  }
+}

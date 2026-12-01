@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Rafaella Albuquerque | Ortodontia e Odontologia em Juiz de Fora",
+  "description": "Consultório odontológico da Dra. Rafaella Albuquerque (CRO/MG 55653) no Edifício Rossi, Centro de Juiz de Fora. Ortodontia com aparelhos fixos, alinhadores invisíveis, ortopedia infantil, limpeza, clareamento e restaurações.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
